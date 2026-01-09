@@ -1,0 +1,29 @@
+{
+  "OreTraits": {
+    "Diamond": { "damageBonus": 0.1 },
+    "Poopite": { "poisonDamage": 0.15, "fearEffect": true },
+    "Obsidian": { "defenseBonus": 0.3 },
+    "Rivalite": { "critChance": 0.2 },
+    "Uranium": { "aoeDamage": 0.05, "scalingStat": "maxHP" },
+    "Mythril": { "defenseBonus": 0.15 },
+    "Eye Ore": { "damageBonus": 0.15, "healthPenalty": -0.1 },
+    "Fireite": { "burnChance": 0.3, "burnDamage": 0.2 },
+    "Magmaite": { "aoeExplosionChance": 0.35, "explosionDamage": 0.5 },
+    "Lightite": { "speedBonus": 0.15 },
+    "Demonite": { "burnReflection": 0.25 },
+    "Darkryte": { "dodgeChance": 0.15 },
+    "Graphite": { "vitalityBonus": 0.05, "damageReduction": 0.12 },
+    "Aetherit": { "speedBonus": 0.05 },
+    "Frost Fossil": { "physicalDamageBonus": 0.175, "speedPenalty": -0.05 },
+    "Velchire": { "speedBonus": 0.2 },
+    "Sanctis": { "staminaBonus": 0.18 },
+    "Snowite": { "slowChance": 0.3, "slowIntensity": 0.15 },
+    "Iceite": { "freezeChance": 0.25, "freezeDuration": 2 },
+    "Mosasaursit": { "healthBonus": 0.35, "speedPenalty": -0.25 },
+    "Etherealite": { "vitalityBonus": 0.35 },
+    "Voidstar": { "critChance": 0.33, "critDamage": 0.15, "healthPenalty": -0.15 },
+    "Malachite": { "poisonChance": 0.33, "poisonDamage": 0.1 },
+    "Crimsonite": { "physicalDamageBonus": 0.2 },
+    "Gargantuan": { "burnDamage": 0.3, "aoeExplosionChance": 0.35 }
+  }
+}
